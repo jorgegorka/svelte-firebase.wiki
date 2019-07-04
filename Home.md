@@ -3,7 +3,7 @@
 This is a free template that you can use as the foundation to create web applications using Svelte and Firebase.
 
 ## Features
-
+* Responsive template
 * Routing
 * Cloud functions
 * Firestore secure rules and indexes
